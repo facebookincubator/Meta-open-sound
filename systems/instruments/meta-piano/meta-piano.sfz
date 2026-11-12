@@ -10,7 +10,7 @@ default_path=ogg/
 // layers rather than scaling gain.
 
 <global>
-ampeg_release=0.035
+ampeg_release=0.8
 amp_veltrack=0
 pitch_random=5
 amp_random=1.5

@@ -31,6 +31,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 
+- **Meta Piano** — the recommended note-off release is now 800 ms (was a
+  20–50 ms fade-out), and `meta-piano.sfz` sets `ampeg_release=0.8` (was
+  0.035), so released notes ring out instead of cutting off.
 - OGG files are stored as regular Git files instead of Git LFS, so raw file
   URLs and "Download ZIP" return audio.
 

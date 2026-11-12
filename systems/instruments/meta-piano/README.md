@@ -121,7 +121,7 @@ instruments, and any context requiring a complete, natural-sounding piano.
 
 - **Character**: Full, warm upright piano tone with medium sustain
 - **Dynamics**: Use the four velocity layers for natural expression — crossfade between adjacent layers for smoother transitions if the engine supports it
-- **Sustain**: Medium natural decay; use a 20–50 ms fade-out on note-off to avoid clicks
+- **Sustain**: Medium natural decay; use an 800 ms release (fade-out) on note-off, so released notes ring out naturally without clicks
 - **Polyphony**: Supports full polyphonic playback; no voice-stealing constraints from the samples themselves
 - **Round-robin**: Single variation per note/velocity; to reduce machine-gun effect on repeated notes, add subtle pitch randomization (±5 cents) and amplitude jitter (±1.5 dB) per trigger
 
