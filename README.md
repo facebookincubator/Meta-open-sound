@@ -1,7 +1,7 @@
 # Meta Open Sound — Free Instrument Samples and Sound Effects
 
 Free, royalty-free instrument samples and sound effects from Meta's Creative
-Audio team. Download multi-sampled piano, nylon guitar, and steel guitar, plus
+Audio team. Download multi-sampled piano, nylon guitar, steel guitar, and electric bass, plus
 289 game and VR sound effects, as WAV or OGG. Use them in games, apps, web
 audio, films, DAW instruments, prototypes, or machine learning.
 
@@ -12,9 +12,12 @@ just as free to use, but you must credit it. See [License](#license).
 
 Each instrument comes with a design specification covering note mapping,
 velocity layers, and playback guidance. The spec doesn't assume an engine, so
-you can build a working sampler in any engine or framework. Each instrument
-also ships an SFZ map that loads directly in SFZ samplers such as sfizz and
-Sforzando.
+you can implement it in your own engine or framework. Each instrument also
+ships an SFZ map. Public exports require static manifest/velocity checks and a
+conservative `sfizz-1.2.3` header/opcode profile (a checked subset, not exhaustive
+upstream support). Passing those checks is **not proof of sampler compatibility**.
+Treat an engine/version as unverified unless matching runtime evidence is
+available; contributor listening is a separate check.
 
 > **AI agents:** start with [AGENTS.md](AGENTS.md). It covers how to find a sample,
 > read its design spec, and download the audio.
@@ -26,6 +29,7 @@ Sforzando.
 | [Meta Piano](systems/instruments/meta-piano/README.md) | 352 | CC0 | Full 88-key upright piano (A0–C8), 4 velocity layers. Warm, full character with medium sustain. |
 | [Meta Nylon Guitar](systems/instruments/meta-nylon-guitar/README.md) | 348 | CC0 | Nylon-string classical guitar (E2–B5), six string zones, 3 dynamic layers (two picked, one fingerstyle). |
 | [Meta Steel Guitar](systems/instruments/meta-steel-guitar/README.md) | 375 | CC0 | Steel-string acoustic guitar (E2–C6), six strings chromatic, 3 velocity layers. |
+| [Meta Electric Bass](systems/instruments/meta-electric-bass/README.md) | 156 | CC0 | Fender Jazz Bass (E1–G3), four strings chromatic to the 12th fret, 3 playing styles (Pick, Finger, Vintage). |
 | [Oculus Audio Pack 1](corpora/oculus-audio-pack/README.md) | 508 | CC BY 4.0 | 289 game and VR sound effects: footsteps on six surfaces, themed UI sets, character vocals, doors, ambience loops, musical stings, horror and interaction foley. Searchable by description. |
 
 ## Common uses
@@ -69,7 +73,8 @@ git sparse-checkout set systems/instruments/meta-piano
 ### Get the full-quality WAV bundle
 
 Download the WAV ZIP from the [Releases](../../releases) page, or with the
-GitHub CLI. It includes the SFZ map, so you can load it in a sampler as-is:
+GitHub CLI. It includes the SFZ map beside the samples (verify compatibility
+with your target engine/version before relying on its playback behavior):
 
 ```bash
 gh release download meta-piano-v1.0.0 \

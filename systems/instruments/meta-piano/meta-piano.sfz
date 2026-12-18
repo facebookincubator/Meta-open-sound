@@ -12,10 +12,11 @@ default_path=ogg/
 <global>
 ampeg_release=0.8
 amp_veltrack=0
-pitch_random=5
+note_polyphony=2
+note_selfmask=off
 amp_random=1.5
 
-<group> lovel=1 hivel=39 xfout_lovel=24 xfout_hivel=39
+<group> group=1 lovel=1 hivel=39 xfout_lovel=24 xfout_hivel=39
 <region> key=21 sample=INSPiano_Vel01_A0_01.ogg
 <region> key=22 sample=INSPiano_Vel01_As0_01.ogg
 <region> key=23 sample=INSPiano_Vel01_B0_01.ogg
@@ -85,6 +86,8 @@ amp_random=1.5
 <region> key=87 sample=INSPiano_Vel01_Ds6_01.ogg
 <region> key=88 sample=INSPiano_Vel01_E6_01.ogg
 <region> key=89 sample=INSPiano_Vel01_F6_01.ogg
+
+<group> group=1 lovel=1 hivel=39 xfout_lovel=24 xfout_hivel=39 loop_mode=one_shot
 <region> key=90 sample=INSPiano_Vel01_Fs6_01.ogg
 <region> key=91 sample=INSPiano_Vel01_G6_01.ogg
 <region> key=92 sample=INSPiano_Vel01_Gs6_01.ogg
@@ -105,7 +108,7 @@ amp_random=1.5
 <region> key=107 sample=INSPiano_Vel01_B7_01.ogg
 <region> key=108 sample=INSPiano_Vel01_C8_01.ogg
 
-<group> lovel=24 hivel=71 xfin_lovel=24 xfin_hivel=39 xfout_lovel=56 xfout_hivel=71
+<group> group=2 lovel=24 hivel=71 xfin_lovel=24 xfin_hivel=39 xfout_lovel=56 xfout_hivel=71
 <region> key=21 sample=INSPiano_Vel02_A0_01.ogg
 <region> key=22 sample=INSPiano_Vel02_As0_01.ogg
 <region> key=23 sample=INSPiano_Vel02_B0_01.ogg
@@ -175,6 +178,8 @@ amp_random=1.5
 <region> key=87 sample=INSPiano_Vel02_Ds6_01.ogg
 <region> key=88 sample=INSPiano_Vel02_E6_01.ogg
 <region> key=89 sample=INSPiano_Vel02_F6_01.ogg
+
+<group> group=2 lovel=24 hivel=71 xfin_lovel=24 xfin_hivel=39 xfout_lovel=56 xfout_hivel=71 loop_mode=one_shot
 <region> key=90 sample=INSPiano_Vel02_Fs6_01.ogg
 <region> key=91 sample=INSPiano_Vel02_G6_01.ogg
 <region> key=92 sample=INSPiano_Vel02_Gs6_01.ogg
@@ -195,7 +200,7 @@ amp_random=1.5
 <region> key=107 sample=INSPiano_Vel02_B7_01.ogg
 <region> key=108 sample=INSPiano_Vel02_C8_01.ogg
 
-<group> lovel=56 hivel=103 xfin_lovel=56 xfin_hivel=71 xfout_lovel=88 xfout_hivel=103
+<group> group=3 lovel=56 hivel=103 xfin_lovel=56 xfin_hivel=71 xfout_lovel=88 xfout_hivel=103
 <region> key=21 sample=INSPiano_Vel03_A0_01.ogg
 <region> key=22 sample=INSPiano_Vel03_As0_01.ogg
 <region> key=23 sample=INSPiano_Vel03_B0_01.ogg
@@ -265,6 +270,8 @@ amp_random=1.5
 <region> key=87 sample=INSPiano_Vel03_Ds6_01.ogg
 <region> key=88 sample=INSPiano_Vel03_E6_01.ogg
 <region> key=89 sample=INSPiano_Vel03_F6_01.ogg
+
+<group> group=3 lovel=56 hivel=103 xfin_lovel=56 xfin_hivel=71 xfout_lovel=88 xfout_hivel=103 loop_mode=one_shot
 <region> key=90 sample=INSPiano_Vel03_Fs6_01.ogg
 <region> key=91 sample=INSPiano_Vel03_G6_01.ogg
 <region> key=92 sample=INSPiano_Vel03_Gs6_01.ogg
@@ -285,7 +292,7 @@ amp_random=1.5
 <region> key=107 sample=INSPiano_Vel03_B7_01.ogg
 <region> key=108 sample=INSPiano_Vel03_C8_01.ogg
 
-<group> lovel=88 hivel=127 xfin_lovel=88 xfin_hivel=103
+<group> group=4 lovel=88 hivel=127 xfin_lovel=88 xfin_hivel=103
 <region> key=21 sample=INSPiano_Vel04_A0_01.ogg
 <region> key=22 sample=INSPiano_Vel04_As0_01.ogg
 <region> key=23 sample=INSPiano_Vel04_B0_01.ogg
@@ -355,6 +362,8 @@ amp_random=1.5
 <region> key=87 sample=INSPiano_Vel04_Ds6_01.ogg
 <region> key=88 sample=INSPiano_Vel04_E6_01.ogg
 <region> key=89 sample=INSPiano_Vel04_F6_01.ogg
+
+<group> group=4 lovel=88 hivel=127 xfin_lovel=88 xfin_hivel=103 loop_mode=one_shot
 <region> key=90 sample=INSPiano_Vel04_Fs6_01.ogg
 <region> key=91 sample=INSPiano_Vel04_G6_01.ogg
 <region> key=92 sample=INSPiano_Vel04_Gs6_01.ogg

@@ -121,9 +121,10 @@ instruments, and any context requiring a complete, natural-sounding piano.
 
 - **Character**: Full, warm upright piano tone with medium sustain
 - **Dynamics**: Use the four velocity layers for natural expression — crossfade between adjacent layers for smoother transitions if the engine supports it
-- **Sustain**: Medium natural decay; use an 800 ms release (fade-out) on note-off, so released notes ring out naturally without clicks
-- **Polyphony**: Supports full polyphonic playback; no voice-stealing constraints from the samples themselves
-- **Round-robin**: Single variation per note/velocity; to reduce machine-gun effect on repeated notes, add subtle pitch randomization (±5 cents) and amplitude jitter (±1.5 dB) per trigger
+- **Sustain**: Below F#6 (MIDI 90), use an 800 ms release (fade-out) on note-off. F#6–C8 (MIDI 90–108) are undamped: play their samples to the natural end regardless of note-off. The SFZ uses `loop_mode=one_shot` for these upper regions; repeated strikes still follow the two-strike polyphony limit below.
+- **Polyphony**: Keep different pitches fully polyphonic, but default repeated-note polyphony to 2 (two overlapping strikes of the same pitch, including release tails). A limit of 1 is the intended piano-modeling behavior; 2 is the chosen compromise because the voice-stealing release is too short and cuts off retriggered notes too abruptly. Preserve the damped-register 800 ms note-off release above.
+- **SFZ repeat-note default**: `meta-piano.sfz` sets `note_polyphony=2` and `note_selfmask=off` (the limit applies regardless of velocity). Each velocity layer has a separate polyphony group, allowing two voices per pitch per layer without crossfaded layers stealing voices from each other. For engines that do not support these SFZ opcodes, implement the two-strike limit per pitch in the playback engine, treating crossfaded layers from one strike as a single note event.
+- **Round-robin**: Single variation per note/velocity; keep the recorded pitch unchanged (no pitch randomization). Subtle amplitude jitter (±1.5 dB) per trigger can reduce the machine-gun effect on repeated notes.
 
 ## Usage Contexts
 

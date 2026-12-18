@@ -279,6 +279,26 @@ always defaulting to one string.
 
 ## Playback Guidance
 
+### SFZ String Control
+
+The reference map uses **MIDI CC20**, not MIDI channel, to select strings:
+`0` = automatic (default), `1` = Low E, `2` = A, `3` = D, `4` = G,
+`5` = B, `6` = High E. Automatic selects one first-position string per pitch,
+using High E from E4 upward. Values `7–127` select no string.
+
+Send CC20 before the note-on it should affect. Changing it does not move or
+stop notes already ringing; `group` / `off_by` still cuts a previous note on
+that same string in either mode. Keep CC20 at zero for ordinary melodic MIDI.
+The selector is shared within an instance, so interleave CC20 and note-on
+messages when a chord uses several explicit strings.
+
+This replaces the previous channel-1 automatic / channels-2–7 per-string
+contract. To migrate explicit-string parts, translate channel `n` to CC20
+value `n-1` before each note-on. MIDI channel alone no longer selects a mode.
+Independent same-pitch note-offs or per-string pitch bends still require
+separate sampler instances; this is not an MPE/channel-aware instrument.
+Validate the exact sampler/version before claiming compatibility.
+
 ### Mapping
 
 - Map each sample to its MIDI note; the set is fully chromatic across E2–C6 (40–84),

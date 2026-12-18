@@ -1,0 +1,639 @@
+{
+  "id": "meta-electric-bass",
+  "name": "Meta Electric Bass",
+  "category": "instruments",
+  "format": "wav",
+  "web_formats": [
+    "ogg"
+  ],
+  "sample_rate": 48000,
+  "bit_depth": 24,
+  "samples": [
+    {
+      "file": "INSBassElectric_StringA_Finger_A1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_A1_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_A2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_A2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_As1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_A#1_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_B1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_B1_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_C2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_C2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_Cs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_C#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_D2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_D2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_Ds2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_D#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_E2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_E2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_F2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_F2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_Fs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_F#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_G2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_G2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Finger_Gs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_G#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_A1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_A1_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_A2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_A2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_As1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_A#1_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_B1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_B1_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_C2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_C2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_Cs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_C#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_D2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_D2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_Ds2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_D#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_E2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_E2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_F2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_F2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_Fs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_F#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_G2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_G2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Pick_Gs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_G#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_A1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_A1_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_A2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_A2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_As1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_A#1_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_B1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_B1_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_C2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_C2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_Cs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_C#2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_D2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_D2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_Ds2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_D#2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_E2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_E2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_F2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_F2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_Fs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_F#2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_G2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_G2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringA_Vintage_Gs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_A_G#2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_A2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_A2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_As2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_A#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_B2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_B2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_C3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_C3_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_Cs3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_C#3_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_D2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_D2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_D3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_D3_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_Ds2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_D#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_E2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_E2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_F2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_F2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_Fs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_F#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_G2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_G2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Finger_Gs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_G#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_A2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_A2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_As2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_A#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_B2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_B2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_C3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_C3_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_Cs3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_C#3_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_D2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_D2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_D3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_D3_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_Ds2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_D#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_E2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_E2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_F2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_F2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_Fs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_F#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_G2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_G2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Pick_Gs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_G#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_A2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_A2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_As2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_A#2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_B2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_B2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_C3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_C3_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_Cs3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_C#3_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_D2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_D2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_D3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_D3_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_Ds2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_D#2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_E2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_E2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_F2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_F2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_Fs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_F#2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_G2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_G2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringD_Vintage_Gs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_D_G#2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_A1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_A1_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_As1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_A#1_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_B1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_B1_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_C2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_C2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_Cs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_C#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_D2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_D2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_Ds2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_D#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_E1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_E1_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_E2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_E2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_F1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_F1_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_Fs1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_F#1_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_G1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_G1_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Finger_Gs1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_G#1_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_A1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_A1_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_As1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_A#1_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_B1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_B1_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_C2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_C2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_Cs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_C#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_D2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_D2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_Ds2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_D#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_E1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_E1_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_E2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_E2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_F1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_F1_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_Fs1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_F#1_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_G1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_G1_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Pick_Gs1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_G#1_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_A1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_A1_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_As1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_A#1_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_B1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_B1_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_C2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_C2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_Cs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_C#2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_D2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_D2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_Ds2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_D#2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_E1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_E1_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_E2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_E2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_F1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_F1_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_Fs1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_F#1_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_G1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_G1_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringE_Vintage_Gs1_01.wav",
+      "original_name": "MetaMix_Bass_Samples_E_G#1_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_A2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_A2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_As2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_A#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_B2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_B2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_C3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_C3_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_Cs3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_C#3_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_D3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_D3_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_Ds3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_D#3_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_E3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_E3_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_F3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_F3_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_Fs3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_F#3_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_G2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_G2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_G3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_G3_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Finger_Gs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_G#2_Finger.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_A2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_A2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_As2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_A#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_B2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_B2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_C3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_C3_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_Cs3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_C#3_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_D3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_D3_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_Ds3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_D#3_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_E3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_E3_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_F3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_F3_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_Fs3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_F#3_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_G2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_G2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_G3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_G3_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Pick_Gs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_G#2_Pick.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_A2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_A2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_As2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_A#2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_B2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_B2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_C3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_C3_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_Cs3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_C#3_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_D3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_D3_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_Ds3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_D#3_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_E3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_E3_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_F3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_F3_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_Fs3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_F#3_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_G2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_G2_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_G3_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_G3_Vintage.wav"
+    },
+    {
+      "file": "INSBassElectric_StringG_Vintage_Gs2_01.wav",
+      "original_name": "MetaMix_Bass_Samples_G_G#2_Vintage.wav"
+    }
+  ],
+  "ogg_dir": "ogg",
+  "license": "CC0-1.0"
+}

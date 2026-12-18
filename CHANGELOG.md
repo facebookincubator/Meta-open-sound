@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 
+- **Meta Electric Bass** — Fender Jazz Bass (E1–G3), four strings chromatic to
+  the 12th fret, 3 playing styles (Pick, Finger, Vintage), 156 samples. String
+  selection uses MIDI CC20, like the guitars.
 - **Oculus Audio Pack 1** — 289 game and VR sound effects (508 files) from the
   2015 Oculus Audio Pack: footsteps on six surfaces, themed UI sets, character
   vocals, doors, ambience loops, musical stings, horror and interaction foley.
@@ -23,14 +26,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   zones, 3 dynamic layers (two picked, one fingerstyle), 348 samples.
 - **Meta Steel Guitar** — steel-string acoustic guitar (E2–C6), six strings
   chromatic, 3 velocity layers, 375 samples.
-- An SFZ map for each instrument (`<id>.sfz`), ready to load in any SFZ sampler
-  and readable as a reference for custom implementations.
+- An SFZ map for each instrument (`<id>.sfz`), readable as a reference for
+  custom implementations. Sampler compatibility requires engine-specific tests.
 - A `SHA256SUMS` file in each instrument directory.
 - Each release now has an OGG ZIP alongside the WAV ZIP, both with the SFZ map
   and checksums.
 
 ### Changed
 
+- **Meta Steel Guitar / Meta Nylon Guitar** — string selection now uses MIDI
+  CC20 (`0` automatic, `1–6` Low E through High E), replacing the channel-1 /
+  channels-2–7 contract that sfizz does not implement. Automatic note mapping,
+  velocity layers, nylon technique keyswitches, and shared string choking are
+  retained. Explicit-string callers must send CC20 before each note-on; see
+  each instrument's migration guidance. Already-published release assets are
+  not changed by this source update.
+
+- **Meta Piano** — removes per-trigger pitch randomization and defaults repeated-note
+  polyphony to 2 per pitch per velocity layer in the SFZ map, preserving velocity
+  crossfades. The design guide documents the release-time compromise (1 is the
+  intended piano-modeling limit) and the default for other playback engines.
 - **Meta Piano** — the recommended note-off release is now 800 ms (was a
   20–50 ms fade-out), and `meta-piano.sfz` sets `ampeg_release=0.8` (was
   0.035), so released notes ring out instead of cutting off.
@@ -45,6 +60,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Fixed
 
+- **Meta Steel Guitar / Meta Nylon Guitar** — in samplers that ignore MIDI
+  channel filters, such as Sforzando, the v1.0.0 SFZ maps played several string
+  layers for one note, so the guitars sounded detuned. The CC20 maps above fix
+  this. Thanks to Bovo for the
+  [detailed report](https://bovo.ai/blog/testing-meta-open-sound-with-bovo-agent).
 - **Meta Piano** — three masters with audible defects, found by the new sample
   audit:
   - `INSPiano_Vel03_Gs5_01` and `INSPiano_Vel04_B4_01` started 67 ms and 33 ms

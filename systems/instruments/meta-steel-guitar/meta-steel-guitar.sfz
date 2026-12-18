@@ -1,17 +1,18 @@
-<control>
-default_path=ogg/
-
 // Meta Steel Guitar: reference SFZ map of README.md.
 //
-// MIDI channel 1 plays each pitch E2-C6 on one string: the lowest string that
-// reaches it at fret 4 or below (first position), and High E from E4 up.
-// Channels 2-7 each play a single string, Low E to High E, over that string's
-// sampled range, for parts that choose strings themselves.
+// CC20=0 (default) plays each pitch E2-C6 on one string: the lowest string
+// that reaches it at fret 4 or below, and High E from E4 up.
+// CC20=1-6 selects Low E, A, D, G, B or High E over its sampled range.
+// Set CC20 before note-on; selection applies to new notes, not ringing voices.
+// Values 7-127 select no string. MIDI channels do not select modes.
 //
 // Velocity: README's 1-48 / 49-96 / 97-127, switched rather than crossfaded,
 // with 3 dB of gain across each layer. A new note on a string cuts the note
-// already ringing on it (group / off_by), across all channels, so at most six
-// notes sound at once, as on a real guitar.
+// already ringing on it (group / off_by), across both selection modes.
+
+<control>
+default_path=ogg/
+set_cc20=0
 
 <global>
 ampeg_release=0.05
@@ -19,7 +20,7 @@ pitch_random=4
 amp_random=1.5
 off_mode=normal
 
-<master> lochan=1 hichan=1
+<master> locc20=0 hicc20=0
 
 <group> group=1 off_by=1 lovel=1 hivel=48 amp_velcurve_1=0.708 amp_velcurve_48=1
 <region> key=40 sample=INSGuitarSteel_StringLowE_Vel01_E2_01.ogg
@@ -192,7 +193,7 @@ off_mode=normal
 <region> key=83 sample=INSGuitarSteel_StringHighE_Vel03_B5_01.ogg
 <region> key=84 sample=INSGuitarSteel_StringHighE_Vel03_C6_01.ogg
 
-<master> lochan=2 hichan=2
+<master> locc20=1 hicc20=1
 
 // B2 is the one pitch the Low E string was not recorded at, so key 47 plays A#2
 // a semitone up, within the +/-2 semitones the README allows. Channel 1 takes
@@ -267,7 +268,7 @@ off_mode=normal
 <region> key=59 sample=INSGuitarSteel_StringLowE_Vel03_B3_01.ogg
 <region> key=60 sample=INSGuitarSteel_StringLowE_Vel03_C4_01.ogg
 
-<master> lochan=3 hichan=3
+<master> locc20=2 hicc20=2
 
 <group> group=2 off_by=2 lovel=1 hivel=48 amp_velcurve_1=0.708 amp_velcurve_48=1
 <region> key=45 sample=INSGuitarSteel_StringA_Vel01_A2_01.ogg
@@ -338,7 +339,7 @@ off_mode=normal
 <region> key=64 sample=INSGuitarSteel_StringA_Vel03_E4_01.ogg
 <region> key=65 sample=INSGuitarSteel_StringA_Vel03_F4_01.ogg
 
-<master> lochan=4 hichan=4
+<master> locc20=3 hicc20=3
 
 <group> group=3 off_by=3 lovel=1 hivel=48 amp_velcurve_1=0.708 amp_velcurve_48=1
 <region> key=50 sample=INSGuitarSteel_StringD_Vel01_D3_01.ogg
@@ -409,7 +410,7 @@ off_mode=normal
 <region> key=69 sample=INSGuitarSteel_StringD_Vel03_A4_01.ogg
 <region> key=70 sample=INSGuitarSteel_StringD_Vel03_As4_01.ogg
 
-<master> lochan=5 hichan=5
+<master> locc20=4 hicc20=4
 
 <group> group=4 off_by=4 lovel=1 hivel=48 amp_velcurve_1=0.708 amp_velcurve_48=1
 <region> key=55 sample=INSGuitarSteel_StringG_Vel01_G3_01.ogg
@@ -480,7 +481,7 @@ off_mode=normal
 <region> key=74 sample=INSGuitarSteel_StringG_Vel03_D5_01.ogg
 <region> key=75 sample=INSGuitarSteel_StringG_Vel03_Ds5_01.ogg
 
-<master> lochan=6 hichan=6
+<master> locc20=5 hicc20=5
 
 <group> group=5 off_by=5 lovel=1 hivel=48 amp_velcurve_1=0.708 amp_velcurve_48=1
 <region> key=59 sample=INSGuitarSteel_StringB_Vel01_B3_01.ogg
@@ -551,7 +552,7 @@ off_mode=normal
 <region> key=78 sample=INSGuitarSteel_StringB_Vel03_Fs5_01.ogg
 <region> key=79 sample=INSGuitarSteel_StringB_Vel03_G5_01.ogg
 
-<master> lochan=7 hichan=7
+<master> locc20=6 hicc20=6
 
 <group> group=6 off_by=6 lovel=1 hivel=48 amp_velcurve_1=0.708 amp_velcurve_48=1
 <region> key=64 sample=INSGuitarSteel_StringHighE_Vel01_E4_01.ogg

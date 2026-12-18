@@ -22,9 +22,9 @@ layer 3, note C4, variation 01.
 
 ## Category IDs
 The vocabulary is the **Universal Category System v8.2.1**, vendored at
-[`ucs/ucs_v8.2.1.csv`](../ucs/ucs_v8.2.1.csv) — 715 CatIDs across 82 categories and
-100 CatShort codes. That file is the source of truth; `naming.py` loads it directly, so
-this document does not restate all 100. Look a code up there rather than guessing.
+[`ucs/ucs_v8.2.1.csv`](../ucs/ucs_v8.2.1.csv) — 738 CatIDs across 81 categories and
+85 CatShort codes. That file is the source of truth; `naming.py` loads it directly, so
+this document does not restate all 85. Look a code up there rather than guessing.
 
 A UCS CatID is the CatShort and SubCategory concatenated: `ANML` + `Dog` = `ANMLDog`,
 `MECH` + `Clik` = `MECHClik`. That is the same shape this library already used

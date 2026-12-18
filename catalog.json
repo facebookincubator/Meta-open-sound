@@ -58,6 +58,29 @@
       "license": "CC0-1.0"
     },
     {
+      "id": "meta-electric-bass",
+      "name": "Meta Electric Bass",
+      "kind": "system",
+      "category": "instruments",
+      "path": "systems/instruments/meta-electric-bass",
+      "description": "Fender Jazz Bass multi-sampled per string, 4 strings chromatic across E1-G3 with 3 playing styles (Pick, Finger, Vintage) per note (156 samples).",
+      "tags": [
+        "bass",
+        "electric-bass",
+        "bass-guitar",
+        "jazz-bass",
+        "plucked",
+        "strings",
+        "pick",
+        "fingerstyle",
+        "playing-styles",
+        "chromatic",
+        "instrument",
+        "INS"
+      ],
+      "license": "CC0-1.0"
+    },
+    {
       "id": "oculus-audio-pack",
       "name": "Oculus Audio Pack 1",
       "kind": "corpus",

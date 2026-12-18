@@ -1,6 +1,3 @@
-<control>
-default_path=ogg/
-
 // Meta Nylon Guitar: reference SFZ map of README.md.
 //
 // Play style is chosen by keyswitch, below the playable range:
@@ -11,14 +8,18 @@ default_path=ogg/
 // The takes are only about 5 dB apart, so velocity also scales level, by up to
 // about 8 dB, in every style.
 //
-// MIDI channel 1 plays each pitch E2-B5 on one string: the lowest string that
-// reaches it at fret 4 or below (first position), and High E from E4 up.
-// Channels 2-7 each play a single string, Low E to High E, over that string's
-// sampled range.
+// CC20=0 (default) plays each pitch E2-B5 on one string: the lowest string
+// that reaches it at fret 4 or below, and High E from E4 up.
+// CC20=1-6 selects Low E, A, D, G, B or High E over its sampled range.
+// Set CC20 before note-on; selection applies to new notes, not ringing voices.
+// Values 7-127 select no string. MIDI channels do not select modes.
 //
 // Notes ring out (one-shot), as the README asks. A new note on a string cuts
-// the note already ringing on it (group / off_by), across all channels, so at
-// most six notes sound at once.
+// the note already ringing on it (group / off_by), across both selection modes.
+
+<control>
+default_path=ogg/
+set_cc20=0
 
 <global>
 sw_lokey=24
@@ -30,7 +31,7 @@ amp_veltrack=60
 pitch_random=4
 amp_random=1.5
 
-<master> lochan=1 hichan=1
+<master> locc20=0 hicc20=0
 
 <group> sw_last=24 group=1 off_by=1 lovel=1 hivel=50 xfout_lovel=35 xfout_hivel=50
 <region> key=40 sample=INSGuitarNylon_StringLowE_Vel01Finger_E2_01.ogg
@@ -368,7 +369,7 @@ amp_random=1.5
 <region> key=82 sample=INSGuitarNylon_StringHighE_Vel03Pick_As5_01.ogg
 <region> key=83 sample=INSGuitarNylon_StringHighE_Vel03Pick_B5_01.ogg
 
-<master> lochan=2 hichan=2
+<master> locc20=1 hicc20=1
 
 <group> sw_last=24 group=1 off_by=1 lovel=1 hivel=50 xfout_lovel=35 xfout_hivel=50
 <region> key=40 sample=INSGuitarNylon_StringLowE_Vel01Finger_E2_01.ogg
@@ -502,7 +503,7 @@ amp_random=1.5
 <region> key=58 sample=INSGuitarNylon_StringLowE_Vel03Pick_As3_01.ogg
 <region> key=59 sample=INSGuitarNylon_StringLowE_Vel03Pick_B3_01.ogg
 
-<master> lochan=3 hichan=3
+<master> locc20=2 hicc20=2
 
 <group> sw_last=24 group=2 off_by=2 lovel=1 hivel=50 xfout_lovel=35 xfout_hivel=50
 <region> key=45 sample=INSGuitarNylon_StringA_Vel01Finger_A2_01.ogg
@@ -630,7 +631,7 @@ amp_random=1.5
 <region> key=62 sample=INSGuitarNylon_StringA_Vel03Pick_D4_01.ogg
 <region> key=63 sample=INSGuitarNylon_StringA_Vel03Pick_Ds4_01.ogg
 
-<master> lochan=4 hichan=4
+<master> locc20=3 hicc20=3
 
 <group> sw_last=24 group=3 off_by=3 lovel=1 hivel=50 xfout_lovel=35 xfout_hivel=50
 <region> key=50 sample=INSGuitarNylon_StringD_Vel01Finger_D3_01.ogg
@@ -758,7 +759,7 @@ amp_random=1.5
 <region> key=67 sample=INSGuitarNylon_StringD_Vel03Pick_G4_01.ogg
 <region> key=68 sample=INSGuitarNylon_StringD_Vel03Pick_Gs4_01.ogg
 
-<master> lochan=5 hichan=5
+<master> locc20=4 hicc20=4
 
 <group> sw_last=24 group=4 off_by=4 lovel=1 hivel=50 xfout_lovel=35 xfout_hivel=50
 <region> key=55 sample=INSGuitarNylon_StringG_Vel01Finger_G3_01.ogg
@@ -886,7 +887,7 @@ amp_random=1.5
 <region> key=72 sample=INSGuitarNylon_StringG_Vel03Pick_C5_01.ogg
 <region> key=73 sample=INSGuitarNylon_StringG_Vel03Pick_Cs5_01.ogg
 
-<master> lochan=6 hichan=6
+<master> locc20=5 hicc20=5
 
 <group> sw_last=24 group=5 off_by=5 lovel=1 hivel=50 xfout_lovel=35 xfout_hivel=50
 <region> key=59 sample=INSGuitarNylon_StringB_Vel01Finger_B3_01.ogg
@@ -1014,7 +1015,7 @@ amp_random=1.5
 <region> key=76 sample=INSGuitarNylon_StringB_Vel03Pick_E5_01.ogg
 <region> key=77 sample=INSGuitarNylon_StringB_Vel03Pick_F5_01.ogg
 
-<master> lochan=7 hichan=7
+<master> locc20=6 hicc20=6
 
 <group> sw_last=24 group=6 off_by=6 lovel=1 hivel=50 xfout_lovel=35 xfout_hivel=50
 <region> key=64 sample=INSGuitarNylon_StringHighE_Vel01Finger_E4_01.ogg

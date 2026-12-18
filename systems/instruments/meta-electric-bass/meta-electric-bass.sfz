@@ -1,0 +1,333 @@
+// Meta Electric Bass: reference SFZ map of README.md.
+//
+// Play style is chosen by keyswitch, below the playable range, and never by
+// velocity (README: styles are timbres, not dynamics):
+//   C1 (24)  Pick
+//   C#1 (25) Finger, the default
+//   D1 (26)  Vintage
+// A style change applies to new notes; notes already ringing keep their style.
+//
+// CC20=0 (default) plays each pitch E1-G3 on one string: the lowest string that
+// reaches it at fret 4 or below (E 28-32, A 33-37, D 38-42, G 43-55).
+// CC20=1-4 selects the E, A, D or G string over its sampled range (frets 0-12).
+// Set CC20 before note-on; selection applies to new notes, not ringing voices.
+// Values 5-127 select no string. The map stops at G3: it does not pitch-shift
+// past the sampled range.
+//
+// Velocity scales level only, from -12 dB at 1 to 0 dB at 127, in every style.
+// Notes ring to their natural decay and fade out over 90 ms on note-off. A new
+// note on a string cuts the note ringing on it (group / off_by), in both
+// selection modes and across styles, so at most four notes sound at once.
+
+<control>
+default_path=ogg/
+set_cc20=0
+
+<global>
+sw_lokey=24
+sw_hikey=26
+sw_default=25
+ampeg_release=0.09
+off_mode=normal
+pitch_random=3
+amp_random=1
+amp_velcurve_1=0.251
+amp_velcurve_127=1
+
+<master> locc20=0 hicc20=0
+
+<group> sw_last=24 group=1 off_by=1
+<region> key=28 sample=INSBassElectric_StringE_Pick_E1_01.ogg
+<region> key=29 sample=INSBassElectric_StringE_Pick_F1_01.ogg
+<region> key=30 sample=INSBassElectric_StringE_Pick_Fs1_01.ogg
+<region> key=31 sample=INSBassElectric_StringE_Pick_G1_01.ogg
+<region> key=32 sample=INSBassElectric_StringE_Pick_Gs1_01.ogg
+
+<group> sw_last=24 group=2 off_by=2
+<region> key=33 sample=INSBassElectric_StringA_Pick_A1_01.ogg
+<region> key=34 sample=INSBassElectric_StringA_Pick_As1_01.ogg
+<region> key=35 sample=INSBassElectric_StringA_Pick_B1_01.ogg
+<region> key=36 sample=INSBassElectric_StringA_Pick_C2_01.ogg
+<region> key=37 sample=INSBassElectric_StringA_Pick_Cs2_01.ogg
+
+<group> sw_last=24 group=3 off_by=3
+<region> key=38 sample=INSBassElectric_StringD_Pick_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringD_Pick_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringD_Pick_E2_01.ogg
+<region> key=41 sample=INSBassElectric_StringD_Pick_F2_01.ogg
+<region> key=42 sample=INSBassElectric_StringD_Pick_Fs2_01.ogg
+
+<group> sw_last=24 group=4 off_by=4
+<region> key=43 sample=INSBassElectric_StringG_Pick_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringG_Pick_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringG_Pick_A2_01.ogg
+<region> key=46 sample=INSBassElectric_StringG_Pick_As2_01.ogg
+<region> key=47 sample=INSBassElectric_StringG_Pick_B2_01.ogg
+<region> key=48 sample=INSBassElectric_StringG_Pick_C3_01.ogg
+<region> key=49 sample=INSBassElectric_StringG_Pick_Cs3_01.ogg
+<region> key=50 sample=INSBassElectric_StringG_Pick_D3_01.ogg
+<region> key=51 sample=INSBassElectric_StringG_Pick_Ds3_01.ogg
+<region> key=52 sample=INSBassElectric_StringG_Pick_E3_01.ogg
+<region> key=53 sample=INSBassElectric_StringG_Pick_F3_01.ogg
+<region> key=54 sample=INSBassElectric_StringG_Pick_Fs3_01.ogg
+<region> key=55 sample=INSBassElectric_StringG_Pick_G3_01.ogg
+
+<group> sw_last=25 group=1 off_by=1
+<region> key=28 sample=INSBassElectric_StringE_Finger_E1_01.ogg
+<region> key=29 sample=INSBassElectric_StringE_Finger_F1_01.ogg
+<region> key=30 sample=INSBassElectric_StringE_Finger_Fs1_01.ogg
+<region> key=31 sample=INSBassElectric_StringE_Finger_G1_01.ogg
+<region> key=32 sample=INSBassElectric_StringE_Finger_Gs1_01.ogg
+
+<group> sw_last=25 group=2 off_by=2
+<region> key=33 sample=INSBassElectric_StringA_Finger_A1_01.ogg
+<region> key=34 sample=INSBassElectric_StringA_Finger_As1_01.ogg
+<region> key=35 sample=INSBassElectric_StringA_Finger_B1_01.ogg
+<region> key=36 sample=INSBassElectric_StringA_Finger_C2_01.ogg
+<region> key=37 sample=INSBassElectric_StringA_Finger_Cs2_01.ogg
+
+<group> sw_last=25 group=3 off_by=3
+<region> key=38 sample=INSBassElectric_StringD_Finger_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringD_Finger_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringD_Finger_E2_01.ogg
+<region> key=41 sample=INSBassElectric_StringD_Finger_F2_01.ogg
+<region> key=42 sample=INSBassElectric_StringD_Finger_Fs2_01.ogg
+
+<group> sw_last=25 group=4 off_by=4
+<region> key=43 sample=INSBassElectric_StringG_Finger_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringG_Finger_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringG_Finger_A2_01.ogg
+<region> key=46 sample=INSBassElectric_StringG_Finger_As2_01.ogg
+<region> key=47 sample=INSBassElectric_StringG_Finger_B2_01.ogg
+<region> key=48 sample=INSBassElectric_StringG_Finger_C3_01.ogg
+<region> key=49 sample=INSBassElectric_StringG_Finger_Cs3_01.ogg
+<region> key=50 sample=INSBassElectric_StringG_Finger_D3_01.ogg
+<region> key=51 sample=INSBassElectric_StringG_Finger_Ds3_01.ogg
+<region> key=52 sample=INSBassElectric_StringG_Finger_E3_01.ogg
+<region> key=53 sample=INSBassElectric_StringG_Finger_F3_01.ogg
+<region> key=54 sample=INSBassElectric_StringG_Finger_Fs3_01.ogg
+<region> key=55 sample=INSBassElectric_StringG_Finger_G3_01.ogg
+
+<group> sw_last=26 group=1 off_by=1
+<region> key=28 sample=INSBassElectric_StringE_Vintage_E1_01.ogg
+<region> key=29 sample=INSBassElectric_StringE_Vintage_F1_01.ogg
+<region> key=30 sample=INSBassElectric_StringE_Vintage_Fs1_01.ogg
+<region> key=31 sample=INSBassElectric_StringE_Vintage_G1_01.ogg
+<region> key=32 sample=INSBassElectric_StringE_Vintage_Gs1_01.ogg
+
+<group> sw_last=26 group=2 off_by=2
+<region> key=33 sample=INSBassElectric_StringA_Vintage_A1_01.ogg
+<region> key=34 sample=INSBassElectric_StringA_Vintage_As1_01.ogg
+<region> key=35 sample=INSBassElectric_StringA_Vintage_B1_01.ogg
+<region> key=36 sample=INSBassElectric_StringA_Vintage_C2_01.ogg
+<region> key=37 sample=INSBassElectric_StringA_Vintage_Cs2_01.ogg
+
+<group> sw_last=26 group=3 off_by=3
+<region> key=38 sample=INSBassElectric_StringD_Vintage_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringD_Vintage_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringD_Vintage_E2_01.ogg
+<region> key=41 sample=INSBassElectric_StringD_Vintage_F2_01.ogg
+<region> key=42 sample=INSBassElectric_StringD_Vintage_Fs2_01.ogg
+
+<group> sw_last=26 group=4 off_by=4
+<region> key=43 sample=INSBassElectric_StringG_Vintage_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringG_Vintage_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringG_Vintage_A2_01.ogg
+<region> key=46 sample=INSBassElectric_StringG_Vintage_As2_01.ogg
+<region> key=47 sample=INSBassElectric_StringG_Vintage_B2_01.ogg
+<region> key=48 sample=INSBassElectric_StringG_Vintage_C3_01.ogg
+<region> key=49 sample=INSBassElectric_StringG_Vintage_Cs3_01.ogg
+<region> key=50 sample=INSBassElectric_StringG_Vintage_D3_01.ogg
+<region> key=51 sample=INSBassElectric_StringG_Vintage_Ds3_01.ogg
+<region> key=52 sample=INSBassElectric_StringG_Vintage_E3_01.ogg
+<region> key=53 sample=INSBassElectric_StringG_Vintage_F3_01.ogg
+<region> key=54 sample=INSBassElectric_StringG_Vintage_Fs3_01.ogg
+<region> key=55 sample=INSBassElectric_StringG_Vintage_G3_01.ogg
+
+<master> locc20=1 hicc20=1
+
+<group> sw_last=24 group=1 off_by=1
+<region> key=28 sample=INSBassElectric_StringE_Pick_E1_01.ogg
+<region> key=29 sample=INSBassElectric_StringE_Pick_F1_01.ogg
+<region> key=30 sample=INSBassElectric_StringE_Pick_Fs1_01.ogg
+<region> key=31 sample=INSBassElectric_StringE_Pick_G1_01.ogg
+<region> key=32 sample=INSBassElectric_StringE_Pick_Gs1_01.ogg
+<region> key=33 sample=INSBassElectric_StringE_Pick_A1_01.ogg
+<region> key=34 sample=INSBassElectric_StringE_Pick_As1_01.ogg
+<region> key=35 sample=INSBassElectric_StringE_Pick_B1_01.ogg
+<region> key=36 sample=INSBassElectric_StringE_Pick_C2_01.ogg
+<region> key=37 sample=INSBassElectric_StringE_Pick_Cs2_01.ogg
+<region> key=38 sample=INSBassElectric_StringE_Pick_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringE_Pick_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringE_Pick_E2_01.ogg
+
+<group> sw_last=25 group=1 off_by=1
+<region> key=28 sample=INSBassElectric_StringE_Finger_E1_01.ogg
+<region> key=29 sample=INSBassElectric_StringE_Finger_F1_01.ogg
+<region> key=30 sample=INSBassElectric_StringE_Finger_Fs1_01.ogg
+<region> key=31 sample=INSBassElectric_StringE_Finger_G1_01.ogg
+<region> key=32 sample=INSBassElectric_StringE_Finger_Gs1_01.ogg
+<region> key=33 sample=INSBassElectric_StringE_Finger_A1_01.ogg
+<region> key=34 sample=INSBassElectric_StringE_Finger_As1_01.ogg
+<region> key=35 sample=INSBassElectric_StringE_Finger_B1_01.ogg
+<region> key=36 sample=INSBassElectric_StringE_Finger_C2_01.ogg
+<region> key=37 sample=INSBassElectric_StringE_Finger_Cs2_01.ogg
+<region> key=38 sample=INSBassElectric_StringE_Finger_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringE_Finger_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringE_Finger_E2_01.ogg
+
+<group> sw_last=26 group=1 off_by=1
+<region> key=28 sample=INSBassElectric_StringE_Vintage_E1_01.ogg
+<region> key=29 sample=INSBassElectric_StringE_Vintage_F1_01.ogg
+<region> key=30 sample=INSBassElectric_StringE_Vintage_Fs1_01.ogg
+<region> key=31 sample=INSBassElectric_StringE_Vintage_G1_01.ogg
+<region> key=32 sample=INSBassElectric_StringE_Vintage_Gs1_01.ogg
+<region> key=33 sample=INSBassElectric_StringE_Vintage_A1_01.ogg
+<region> key=34 sample=INSBassElectric_StringE_Vintage_As1_01.ogg
+<region> key=35 sample=INSBassElectric_StringE_Vintage_B1_01.ogg
+<region> key=36 sample=INSBassElectric_StringE_Vintage_C2_01.ogg
+<region> key=37 sample=INSBassElectric_StringE_Vintage_Cs2_01.ogg
+<region> key=38 sample=INSBassElectric_StringE_Vintage_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringE_Vintage_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringE_Vintage_E2_01.ogg
+
+<master> locc20=2 hicc20=2
+
+<group> sw_last=24 group=2 off_by=2
+<region> key=33 sample=INSBassElectric_StringA_Pick_A1_01.ogg
+<region> key=34 sample=INSBassElectric_StringA_Pick_As1_01.ogg
+<region> key=35 sample=INSBassElectric_StringA_Pick_B1_01.ogg
+<region> key=36 sample=INSBassElectric_StringA_Pick_C2_01.ogg
+<region> key=37 sample=INSBassElectric_StringA_Pick_Cs2_01.ogg
+<region> key=38 sample=INSBassElectric_StringA_Pick_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringA_Pick_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringA_Pick_E2_01.ogg
+<region> key=41 sample=INSBassElectric_StringA_Pick_F2_01.ogg
+<region> key=42 sample=INSBassElectric_StringA_Pick_Fs2_01.ogg
+<region> key=43 sample=INSBassElectric_StringA_Pick_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringA_Pick_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringA_Pick_A2_01.ogg
+
+<group> sw_last=25 group=2 off_by=2
+<region> key=33 sample=INSBassElectric_StringA_Finger_A1_01.ogg
+<region> key=34 sample=INSBassElectric_StringA_Finger_As1_01.ogg
+<region> key=35 sample=INSBassElectric_StringA_Finger_B1_01.ogg
+<region> key=36 sample=INSBassElectric_StringA_Finger_C2_01.ogg
+<region> key=37 sample=INSBassElectric_StringA_Finger_Cs2_01.ogg
+<region> key=38 sample=INSBassElectric_StringA_Finger_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringA_Finger_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringA_Finger_E2_01.ogg
+<region> key=41 sample=INSBassElectric_StringA_Finger_F2_01.ogg
+<region> key=42 sample=INSBassElectric_StringA_Finger_Fs2_01.ogg
+<region> key=43 sample=INSBassElectric_StringA_Finger_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringA_Finger_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringA_Finger_A2_01.ogg
+
+<group> sw_last=26 group=2 off_by=2
+<region> key=33 sample=INSBassElectric_StringA_Vintage_A1_01.ogg
+<region> key=34 sample=INSBassElectric_StringA_Vintage_As1_01.ogg
+<region> key=35 sample=INSBassElectric_StringA_Vintage_B1_01.ogg
+<region> key=36 sample=INSBassElectric_StringA_Vintage_C2_01.ogg
+<region> key=37 sample=INSBassElectric_StringA_Vintage_Cs2_01.ogg
+<region> key=38 sample=INSBassElectric_StringA_Vintage_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringA_Vintage_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringA_Vintage_E2_01.ogg
+<region> key=41 sample=INSBassElectric_StringA_Vintage_F2_01.ogg
+<region> key=42 sample=INSBassElectric_StringA_Vintage_Fs2_01.ogg
+<region> key=43 sample=INSBassElectric_StringA_Vintage_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringA_Vintage_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringA_Vintage_A2_01.ogg
+
+<master> locc20=3 hicc20=3
+
+<group> sw_last=24 group=3 off_by=3
+<region> key=38 sample=INSBassElectric_StringD_Pick_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringD_Pick_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringD_Pick_E2_01.ogg
+<region> key=41 sample=INSBassElectric_StringD_Pick_F2_01.ogg
+<region> key=42 sample=INSBassElectric_StringD_Pick_Fs2_01.ogg
+<region> key=43 sample=INSBassElectric_StringD_Pick_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringD_Pick_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringD_Pick_A2_01.ogg
+<region> key=46 sample=INSBassElectric_StringD_Pick_As2_01.ogg
+<region> key=47 sample=INSBassElectric_StringD_Pick_B2_01.ogg
+<region> key=48 sample=INSBassElectric_StringD_Pick_C3_01.ogg
+<region> key=49 sample=INSBassElectric_StringD_Pick_Cs3_01.ogg
+<region> key=50 sample=INSBassElectric_StringD_Pick_D3_01.ogg
+
+<group> sw_last=25 group=3 off_by=3
+<region> key=38 sample=INSBassElectric_StringD_Finger_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringD_Finger_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringD_Finger_E2_01.ogg
+<region> key=41 sample=INSBassElectric_StringD_Finger_F2_01.ogg
+<region> key=42 sample=INSBassElectric_StringD_Finger_Fs2_01.ogg
+<region> key=43 sample=INSBassElectric_StringD_Finger_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringD_Finger_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringD_Finger_A2_01.ogg
+<region> key=46 sample=INSBassElectric_StringD_Finger_As2_01.ogg
+<region> key=47 sample=INSBassElectric_StringD_Finger_B2_01.ogg
+<region> key=48 sample=INSBassElectric_StringD_Finger_C3_01.ogg
+<region> key=49 sample=INSBassElectric_StringD_Finger_Cs3_01.ogg
+<region> key=50 sample=INSBassElectric_StringD_Finger_D3_01.ogg
+
+<group> sw_last=26 group=3 off_by=3
+<region> key=38 sample=INSBassElectric_StringD_Vintage_D2_01.ogg
+<region> key=39 sample=INSBassElectric_StringD_Vintage_Ds2_01.ogg
+<region> key=40 sample=INSBassElectric_StringD_Vintage_E2_01.ogg
+<region> key=41 sample=INSBassElectric_StringD_Vintage_F2_01.ogg
+<region> key=42 sample=INSBassElectric_StringD_Vintage_Fs2_01.ogg
+<region> key=43 sample=INSBassElectric_StringD_Vintage_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringD_Vintage_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringD_Vintage_A2_01.ogg
+<region> key=46 sample=INSBassElectric_StringD_Vintage_As2_01.ogg
+<region> key=47 sample=INSBassElectric_StringD_Vintage_B2_01.ogg
+<region> key=48 sample=INSBassElectric_StringD_Vintage_C3_01.ogg
+<region> key=49 sample=INSBassElectric_StringD_Vintage_Cs3_01.ogg
+<region> key=50 sample=INSBassElectric_StringD_Vintage_D3_01.ogg
+
+<master> locc20=4 hicc20=4
+
+<group> sw_last=24 group=4 off_by=4
+<region> key=43 sample=INSBassElectric_StringG_Pick_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringG_Pick_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringG_Pick_A2_01.ogg
+<region> key=46 sample=INSBassElectric_StringG_Pick_As2_01.ogg
+<region> key=47 sample=INSBassElectric_StringG_Pick_B2_01.ogg
+<region> key=48 sample=INSBassElectric_StringG_Pick_C3_01.ogg
+<region> key=49 sample=INSBassElectric_StringG_Pick_Cs3_01.ogg
+<region> key=50 sample=INSBassElectric_StringG_Pick_D3_01.ogg
+<region> key=51 sample=INSBassElectric_StringG_Pick_Ds3_01.ogg
+<region> key=52 sample=INSBassElectric_StringG_Pick_E3_01.ogg
+<region> key=53 sample=INSBassElectric_StringG_Pick_F3_01.ogg
+<region> key=54 sample=INSBassElectric_StringG_Pick_Fs3_01.ogg
+<region> key=55 sample=INSBassElectric_StringG_Pick_G3_01.ogg
+
+<group> sw_last=25 group=4 off_by=4
+<region> key=43 sample=INSBassElectric_StringG_Finger_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringG_Finger_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringG_Finger_A2_01.ogg
+<region> key=46 sample=INSBassElectric_StringG_Finger_As2_01.ogg
+<region> key=47 sample=INSBassElectric_StringG_Finger_B2_01.ogg
+<region> key=48 sample=INSBassElectric_StringG_Finger_C3_01.ogg
+<region> key=49 sample=INSBassElectric_StringG_Finger_Cs3_01.ogg
+<region> key=50 sample=INSBassElectric_StringG_Finger_D3_01.ogg
+<region> key=51 sample=INSBassElectric_StringG_Finger_Ds3_01.ogg
+<region> key=52 sample=INSBassElectric_StringG_Finger_E3_01.ogg
+<region> key=53 sample=INSBassElectric_StringG_Finger_F3_01.ogg
+<region> key=54 sample=INSBassElectric_StringG_Finger_Fs3_01.ogg
+<region> key=55 sample=INSBassElectric_StringG_Finger_G3_01.ogg
+
+<group> sw_last=26 group=4 off_by=4
+<region> key=43 sample=INSBassElectric_StringG_Vintage_G2_01.ogg
+<region> key=44 sample=INSBassElectric_StringG_Vintage_Gs2_01.ogg
+<region> key=45 sample=INSBassElectric_StringG_Vintage_A2_01.ogg
+<region> key=46 sample=INSBassElectric_StringG_Vintage_As2_01.ogg
+<region> key=47 sample=INSBassElectric_StringG_Vintage_B2_01.ogg
+<region> key=48 sample=INSBassElectric_StringG_Vintage_C3_01.ogg
+<region> key=49 sample=INSBassElectric_StringG_Vintage_Cs3_01.ogg
+<region> key=50 sample=INSBassElectric_StringG_Vintage_D3_01.ogg
+<region> key=51 sample=INSBassElectric_StringG_Vintage_Ds3_01.ogg
+<region> key=52 sample=INSBassElectric_StringG_Vintage_E3_01.ogg
+<region> key=53 sample=INSBassElectric_StringG_Vintage_F3_01.ogg
+<region> key=54 sample=INSBassElectric_StringG_Vintage_Fs3_01.ogg
+<region> key=55 sample=INSBassElectric_StringG_Vintage_G3_01.ogg

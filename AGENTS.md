@@ -30,7 +30,7 @@ use the entry:
 | `corpus` | `corpora/<id>/` | a large set of unrelated sounds | by searching descriptions |
 | `guide` | `guides/<id>/` | written guidance on audio work, with no audio | read it |
 
-The public entries today are three instruments (`system`) and one sound-effects
+The public entries today are four instruments (`system`) and one sound-effects
 `corpus`, `oculus-audio-pack`. Branch on `kind` anyway, so your code still works when
 guides are published.
 
@@ -48,10 +48,25 @@ meant to be played: which layer to use at which velocity, how to fill notes betw
 sampled pitches, and whether to let notes ring or cut them off. It doesn't assume an
 engine. Apply it in whatever framework the project uses.
 
-Instruments also have `<path>/<id>.sfz`, the spec written as an SFZ map. Load it in an
-SFZ sampler, or read it as the exact velocity splits, crossfades and key ranges when you
-implement the spec yourself. Its sample paths are relative to the collection directory.
+Instruments also have `<path>/<id>.sfz`, the spec written as an SFZ map. Read it
+for the authored velocity splits, crossfades and key ranges when implementing
+the spec yourself. Its sample paths are relative to the collection directory.
 `<path>/SHA256SUMS` lists a checksum for every file in the collection.
+
+### SFZ compatibility is engine/version-specific
+
+Public exports enforce static manifest/velocity validation and a conservative
+`sfizz-1.2.3` header/opcode profile. The profile is a checked subset of the syntax
+used by these instruments, **not exhaustive upstream support or runtime proof**.
+A valid map does not mean an engine implements its selection, note-off, choke,
+or overlap behavior. Do not infer support for another sampler or version.
+
+Before claiming compatibility, name the target engine/version and retain real
+runtime tests (all modes, velocity boundaries, note-off, same-string choke and
+cross-string overlap), logs, and SHA-256 hashes of the tested SFZ and samples.
+Test the actual WAV/OGG variant you use. Contributor audition checks musical
+intent separately; it cannot replace engine tests. Untested, blocked or skipped
+runtime tests or listening remain **unverified**, never passed.
 
 ### Manifest fields
 
@@ -69,6 +84,7 @@ underscore-separated field narrows the scope:
 INSPiano_Vel03_C4_01                     instrument / piano, velocity layer 3, note C4, variation 01
 INSGuitarSteel_StringA_Vel02_D3_01       steel guitar, A string, velocity layer 2, note D3
 INSGuitarNylon_StringLowE_Vel01Finger_E2_01   nylon guitar, low E string, softest layer (fingerstyle), E2
+INSBassElectric_StringA_Finger_A1_01     electric bass, A string, finger style, note A1
 ```
 
 Notes use scientific pitch, with `s` for sharp (`Gs3` is G♯3). Velocity layers count up
